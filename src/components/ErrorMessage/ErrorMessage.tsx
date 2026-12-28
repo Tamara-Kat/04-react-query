@@ -2,7 +2,7 @@ interface ErrorMessageProps {
   message?: string;
 }
 
-export function ErrorMessage({
+export default function ErrorMessage({
   message = "Сталася помилка під час завантаження. Спробуй ще раз.",
 }: ErrorMessageProps) {
   return (

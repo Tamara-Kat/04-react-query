@@ -5,7 +5,7 @@ interface SearchBarProps {
   onSubmit: (query: string) => void;
 }
 
-export function SearchBar({ onSubmit }: SearchBarProps) {
+export default function SearchBar({ onSubmit }: SearchBarProps) {
   const handleSubmit = (formData: FormData) => {
     const rawQuery = formData.get("query");
     const trimmed = typeof rawQuery === "string" ? rawQuery.trim() : "";

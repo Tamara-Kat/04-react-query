@@ -7,7 +7,7 @@ interface MovieGridProps {
   onSelect: (movie: Movie) => void;
 }
 
-export function MovieGrid({ movies, onSelect }: MovieGridProps) {
+export default function MovieGrid({ movies, onSelect }: MovieGridProps) {
   return (
     <ul className={styles.grid}>
       {movies.map((movie) => {

@@ -1,6 +1,11 @@
 import { useEffect, useState } from "react";
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
-import ReactPaginate from "react-paginate";
+import ReactPaginateModule from "react-paginate";
+
+const ReactPaginate =
+  (ReactPaginateModule as unknown as { default?: typeof ReactPaginateModule })
+    .default ?? ReactPaginateModule;
+
 import toast, { Toaster } from "react-hot-toast";
 import type { Movie, MoviesResponse } from "../../types/movie";
 import { fetchMovies } from "../../services/movieService";
@@ -75,3 +80,4 @@ export default function App() {
     </div>
   );
 }
+
